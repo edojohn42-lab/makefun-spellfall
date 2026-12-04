@@ -16,3 +16,8 @@ export function createRandom(seed) {
 export function dailySeed(date = new Date()) {
   return date.getFullYear() * 10000 + (date.getMonth() + 1) * 100 + date.getDate();
 }
+
+/** An integer in [0, n) from a random source — one draw, like the source itself. */
+export function randomInt(random, n) {
+  return Math.floor(random() * n);
+}
