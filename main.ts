@@ -7,6 +7,8 @@
 // from beside this file to /output and writes /output/dossier.json, the summary
 // the judge reads, with the vendored make.fun library. Put the game's 4 JPEG
 // screenshots in screenshots/ (the first by name is the cover) and run it.
+// The screenshots are real renders of the game, staged deterministically by
+// game/src/shots.js (?shot=howto|play|word|end, listed in shots.json).
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
