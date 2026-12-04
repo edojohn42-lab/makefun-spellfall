@@ -18,6 +18,13 @@ breaks your combo. Every 5th banked word raises a golden **CLEAR SKY** target
 word worth a big bonus and a calmer sea. The rain quickens as the clock runs
 down, and each day deals everyone the same seeded rain — the Daily Tide.
 
+## Controls
+
+- **Type** a letter that is falling to claim its tile (or **click** the tile)
+- **ENTER** banks the tray when it spells a real word
+- **BACKSPACE** takes the last letter back; clicking a claimed tile releases it
+- **P / ESC** pauses
+
 ## Play it
 
 ```sh
