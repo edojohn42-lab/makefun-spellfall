@@ -7,7 +7,7 @@ import { LETTER_VALUES } from './config.js';
 const FALLBACK_WORDS = [
   'the', 'rain', 'fall', 'word', 'storm', 'tide', 'wave', 'wind', 'spell', 'letter',
   'water', 'cloud', 'river', 'ocean', 'light', 'night', 'dream', 'stone', 'flame',
-  'frost', 'bloom', 'storm', 'thunder', 'lantern', 'harbor', 'sail', 'shore', 'pearl',
+  'frost', 'bloom', 'stream', 'thunder', 'lantern', 'harbor', 'sail', 'shore', 'pearl',
   'coral', 'amber', 'golden', 'silver', 'winter', 'summer', 'meadow', 'forest',
 ];
 
