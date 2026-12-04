@@ -104,7 +104,7 @@ function runGame() {
       if (screen !== SCREEN_PLAY) return;
       const stray = world.typeLetter(ch);
       if (stray) missSound();
-      else tickSound();
+      else tickSound(world.state.tray.length);
     },
     onBackspace() {
       if (screen === SCREEN_PLAY) world.backspace();
@@ -124,7 +124,7 @@ function runGame() {
       if (hits.length > 0) {
         const tile = hits[hits.length - 1];
         world.tapTile(tile);
-        tickSound();
+        tickSound(world.state.tray.length);
       }
     },
   }, (cx, cy) => renderer.toField(cx, cy));
