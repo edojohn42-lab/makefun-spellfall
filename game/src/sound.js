@@ -55,9 +55,9 @@ function fizz(delay = 0) {
   src.start(ac.currentTime + delay);
 }
 
-/** A claimed letter's soft tick. */
-export function tickSound() {
-  tone(660, 0, 0.06, 'triangle', 0.05);
+/** A claimed letter's soft tick — the pitch climbs as the tray fills, so a long word sounds like a run up a ladder. */
+export function tickSound(trayLength = 0) {
+  tone(660 * Math.pow(1.059, Math.min(trayLength, 8)), 0, 0.06, 'triangle', 0.05);
 }
 
 /** A banked word: three notes climbing with the combo. */
