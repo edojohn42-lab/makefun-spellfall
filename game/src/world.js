@@ -5,7 +5,7 @@
 // screenshot staging rely on.
 
 import { COLUMNS, FIELD, HUD_HEIGHT, LETTER_WEIGHTS, RAIN, ROUND_SECONDS, TARGET, TILE, WATER } from './config.js';
-import { createRandom } from './random.js';
+import { createRandom, randomInt } from './random.js';
 import { isWord, pickWord, wordBaseValue } from './words.js';
 
 export const EVENT_BANK = 1;
@@ -64,7 +64,7 @@ export function createWorld(seed) {
   }
 
   function spawnTile(letter = null, golden = false, yOverride = null) {
-    const col = Math.floor(state.random() * COLUMNS);
+    const col = randomInt(state.random, COLUMNS);
     const phase = rainPhase();
     const tile = {
       id: state.nextId++,
