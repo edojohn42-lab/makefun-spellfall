@@ -47,14 +47,13 @@ unchanged from the contest kit).
 
 ## The word list
 
-`game/src/words.txt` holds the 6,826 words the game accepts (3–8 letters).
-It is the intersection of two public-domain-style sources, filtered to common
-playable English: the frequency-ordered
-[google-10000-english](https://github.com/first20hours/google-10000-english)
-list, kept only where the word also appears in the
-[dwyl/english-words](https://github.com/dwyl/english-words) `words_alpha`
-dictionary. Common words only — no obscure Scrabble-only entries — so a word a
-player would try is a word the game knows.
+`game/src/words.txt` holds the vocabulary the game accepts: about 2,660
+unique common English words of 3–8 letters (the loader filters the file to
+`a–z`, 3–8 letters, so a few longer entries are ignored). The list is
+hand-authored for this game — everyday words a player would actually try,
+weighted toward the vocabulary of the rain itself: weather, water, animals,
+food, work and play. No obscure Scrabble-only entries, so if you can spell it
+from the falling letters, the game almost certainly knows it.
 
 ## Structure
 
